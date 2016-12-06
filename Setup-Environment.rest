@@ -14,3 +14,9 @@
     cp -r include/ /development/gtest-1.7/
     cp libgtest_main.so /development/gtest-1.7/lib/
     cp libgtest.so /development/gtest-1.7/lib/
+
+1. Install Lcov
+-----------------
+-Install ::
+    sudo apt-get update
+    sudo apt-get install lcov
