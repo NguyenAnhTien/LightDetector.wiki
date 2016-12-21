@@ -1,6 +1,6 @@
-up vote
-638
-down vote
+
+http://stackoverflow.com/questions/1519006/how-do-you-create-a-remote-git-branch
+
 First, you must create your branch locally
 
 git checkout -b your_branch
