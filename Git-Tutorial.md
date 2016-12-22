@@ -54,3 +54,5 @@ I know this question and the accepted answers are rather old, but the behaviour 
 To add to your global Git configuration, run this on the command line:
 
 $ git config --global push.default current
+
+ git status . --porcelain
