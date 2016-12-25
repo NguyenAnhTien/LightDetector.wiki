@@ -25,3 +25,20 @@ pyzmq-16.0.2
 pip-9.0.1
 
 sudo apt-get install lib32z1-dev lib32ncurses5-dev lib32stdc++6
+
+
+
+The package (32 bit) you are looking for is libbz2-1.0:i386, its 64 bit version is libbz2-1.0:amd64.
+
+At first enable multi-arch support (if not done already):
+
+sudo dpkg --add-architecture i386
+
+Now run:
+
+sudo apt-get update
+
+You can now install the package by:
+
+sudo apt-get install libbz2-1.0:i386
+
